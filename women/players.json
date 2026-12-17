@@ -1,0 +1,1668 @@
+{
+ "tour": "JLPGA",
+ "year": "2026",
+ "stats": [
+  {
+   "key": "Distance",
+   "name": "パワー",
+   "type_label": "パワー型",
+   "color": "#E63946",
+   "catchphrase": "規格外の飛距離で魅せるパワーヒッター"
+  },
+  {
+   "key": "FW_Keep",
+   "name": "正確性",
+   "type_label": "正確性型",
+   "color": "#457B9D",
+   "catchphrase": "フェアウェイを外さない精密コントローラー"
+  },
+  {
+   "key": "Putts",
+   "name": "決定力",
+   "type_label": "決定力型",
+   "color": "#F1C40F",
+   "catchphrase": "外さない決定力でスコアメイク"
+  },
+  {
+   "key": "GIR",
+   "name": "安定感",
+   "type_label": "安定感型",
+   "color": "#2A9D8F",
+   "catchphrase": "崩れない安定感でグリーンを捉える"
+  }
+ ],
+ "players": [
+  {
+   "id": "1000639",
+   "name": "横峯 さくら",
+   "card": "cards/横峯さくら_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 57.3,
+    "FW_Keep": 41.5,
+    "Putts": 46.0,
+    "GIR": 42.5
+   },
+   "ranks": {
+    "Distance": "24",
+    "FW_Keep": "70",
+    "Putts": "60",
+    "GIR": "67"
+   },
+   "stats": {
+    "Distance": 244.22,
+    "FW_Keep": 61.12,
+    "Putts": 1.83,
+    "GIR": 63.64
+   }
+  },
+  {
+   "id": "1000679",
+   "name": "藤田 さいき",
+   "card": "cards/藤田さいき_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 60.6,
+    "FW_Keep": 50.5,
+    "Putts": 40.9,
+    "GIR": 54.4
+   },
+   "ranks": {
+    "Distance": "13",
+    "FW_Keep": "48",
+    "Putts": "71",
+    "GIR": "34"
+   },
+   "stats": {
+    "Distance": 247.02,
+    "FW_Keep": 67.02,
+    "Putts": 1.85,
+    "GIR": 68.31
+   }
+  },
+  {
+   "id": "1000684",
+   "name": "笠 りつ子",
+   "card": "cards/笠りつ子_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 51.9,
+    "FW_Keep": 55.8,
+    "Putts": 52.0,
+    "GIR": 54.3
+   },
+   "ranks": {
+    "Distance": "38",
+    "FW_Keep": "26",
+    "Putts": "38",
+    "GIR": "35"
+   },
+   "stats": {
+    "Distance": 239.71,
+    "FW_Keep": 70.48,
+    "Putts": 1.81,
+    "GIR": 68.28
+   }
+  },
+  {
+   "id": "1000695",
+   "name": "下川 めぐみ",
+   "card": "cards/下川めぐみ_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 34.1,
+    "FW_Keep": 55.5,
+    "Putts": 30.1,
+    "GIR": 39.4
+   },
+   "ranks": {
+    "Distance": "83",
+    "FW_Keep": "27",
+    "Putts": "85",
+    "GIR": "74"
+   },
+   "stats": {
+    "Distance": 224.58,
+    "FW_Keep": 70.28,
+    "Putts": 1.89,
+    "GIR": 62.41
+   }
+  },
+  {
+   "id": "1000709",
+   "name": "穴井 詩",
+   "card": "cards/穴井詩_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 74.9,
+    "FW_Keep": 34.2,
+    "Putts": 34.1,
+    "GIR": 63.2
+   },
+   "ranks": {
+    "Distance": "1",
+    "FW_Keep": "83",
+    "Putts": "83",
+    "GIR": "7"
+   },
+   "stats": {
+    "Distance": 259.17,
+    "FW_Keep": 56.3,
+    "Putts": 1.87,
+    "GIR": 71.8
+   }
+  },
+  {
+   "id": "1000716",
+   "name": "木戸 愛",
+   "card": "cards/木戸愛_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 50.3,
+    "FW_Keep": 52.8,
+    "Putts": 61.7,
+    "GIR": 60.9
+   },
+   "ranks": {
+    "Distance": "45",
+    "FW_Keep": "35",
+    "Putts": "10",
+    "GIR": "12"
+   },
+   "stats": {
+    "Distance": 238.32,
+    "FW_Keep": 68.53,
+    "Putts": 1.78,
+    "GIR": 70.88
+   }
+  },
+  {
+   "id": "1000780",
+   "name": "青木 瀬令奈",
+   "card": "cards/青木瀬令奈_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 31.9,
+    "FW_Keep": 61.4,
+    "Putts": 59.8,
+    "GIR": 39.2
+   },
+   "ranks": {
+    "Distance": "85",
+    "FW_Keep": "10",
+    "Putts": "15",
+    "GIR": "76"
+   },
+   "stats": {
+    "Distance": 222.71,
+    "FW_Keep": 74.17,
+    "Putts": 1.79,
+    "GIR": 62.36
+   }
+  },
+  {
+   "id": "1000799",
+   "name": "金田 久美子",
+   "card": "cards/金田久美子_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 36.8,
+    "FW_Keep": 41.6,
+    "Putts": 48.4,
+    "GIR": 43.7
+   },
+   "ranks": {
+    "Distance": "80",
+    "FW_Keep": "69",
+    "Putts": "50",
+    "GIR": "64"
+   },
+   "stats": {
+    "Distance": 226.89,
+    "FW_Keep": 61.17,
+    "Putts": 1.82,
+    "GIR": 64.11
+   }
+  },
+  {
+   "id": "1000823",
+   "name": "渡邉 彩香",
+   "card": "cards/渡邉彩香_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 61.2,
+    "FW_Keep": 14.1,
+    "Putts": 51.0,
+    "GIR": 32.7
+   },
+   "ranks": {
+    "Distance": "11",
+    "FW_Keep": "88",
+    "Putts": "44",
+    "GIR": "83"
+   },
+   "stats": {
+    "Distance": 247.54,
+    "FW_Keep": 43.12,
+    "Putts": 1.82,
+    "GIR": 59.77
+   }
+  },
+  {
+   "id": "1000833",
+   "name": "鈴木 愛",
+   "card": "cards/鈴木愛_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 52.3,
+    "FW_Keep": 50.2,
+    "Putts": 69.9,
+    "GIR": 52.6
+   },
+   "ranks": {
+    "Distance": "37",
+    "FW_Keep": "51",
+    "Putts": "3",
+    "GIR": "37"
+   },
+   "stats": {
+    "Distance": 240.04,
+    "FW_Keep": 66.83,
+    "Putts": 1.75,
+    "GIR": 67.61
+   }
+  },
+  {
+   "id": "1000912",
+   "name": "全 美貞",
+   "card": "cards/全美貞_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 52.6,
+    "FW_Keep": 50.7,
+    "Putts": 53.0,
+    "GIR": 47.7
+   },
+   "ranks": {
+    "Distance": "35",
+    "FW_Keep": "46",
+    "Putts": "35",
+    "GIR": "55"
+   },
+   "stats": {
+    "Distance": 240.25,
+    "FW_Keep": 67.12,
+    "Putts": 1.81,
+    "GIR": 65.69
+   }
+  },
+  {
+   "id": "1000921",
+   "name": "申 ジエ",
+   "card": "cards/申ジエ_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 53.5,
+    "FW_Keep": 59.4,
+    "Putts": 59.9,
+    "GIR": 62.2
+   },
+   "ranks": {
+    "Distance": "32",
+    "FW_Keep": "15",
+    "Putts": "14",
+    "GIR": "9"
+   },
+   "stats": {
+    "Distance": 241.0,
+    "FW_Keep": 72.86,
+    "Putts": 1.79,
+    "GIR": 71.41
+   }
+  },
+  {
+   "id": "1000930",
+   "name": "サイ ペイイン",
+   "card": "cards/サイペイイン_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 49.5,
+    "FW_Keep": 52.7,
+    "Putts": 50.7,
+    "GIR": 49.9
+   },
+   "ranks": {
+    "Distance": "47",
+    "FW_Keep": "36",
+    "Putts": "46",
+    "GIR": "49"
+   },
+   "stats": {
+    "Distance": 237.6,
+    "FW_Keep": 68.47,
+    "Putts": 1.82,
+    "GIR": 66.54
+   }
+  },
+  {
+   "id": "1002836",
+   "name": "沖 せいら",
+   "card": "cards/沖せいら_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 38.1,
+    "FW_Keep": 64.1,
+    "Putts": 47.5,
+    "GIR": 47.9
+   },
+   "ranks": {
+    "Distance": "78",
+    "FW_Keep": "7",
+    "Putts": "54",
+    "GIR": "54"
+   },
+   "stats": {
+    "Distance": 227.97,
+    "FW_Keep": 75.97,
+    "Putts": 1.83,
+    "GIR": 65.75
+   }
+  },
+  {
+   "id": "1002868",
+   "name": "川岸 史果",
+   "card": "cards/川岸史果_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 62.8,
+    "FW_Keep": 35.8,
+    "Putts": 45.9,
+    "GIR": 45.1
+   },
+   "ranks": {
+    "Distance": "7",
+    "FW_Keep": "81",
+    "Putts": "61",
+    "GIR": "59"
+   },
+   "stats": {
+    "Distance": 248.89,
+    "FW_Keep": 57.38,
+    "Putts": 1.83,
+    "GIR": 64.68
+   }
+  },
+  {
+   "id": "1002877",
+   "name": "森田 遥",
+   "card": "cards/森田遥_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 42.1,
+    "FW_Keep": 47.9,
+    "Putts": 51.2,
+    "GIR": 42.2
+   },
+   "ranks": {
+    "Distance": "69",
+    "FW_Keep": "62",
+    "Putts": "43",
+    "GIR": "69"
+   },
+   "stats": {
+    "Distance": 231.37,
+    "FW_Keep": 65.31,
+    "Putts": 1.82,
+    "GIR": 63.51
+   }
+  },
+  {
+   "id": "1002914",
+   "name": "ささき しょうこ",
+   "card": "cards/ささきしょうこ_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 38.5,
+    "FW_Keep": 59.3,
+    "Putts": 56.5,
+    "GIR": 38.1
+   },
+   "ranks": {
+    "Distance": "77",
+    "FW_Keep": "16",
+    "Putts": "21",
+    "GIR": "78"
+   },
+   "stats": {
+    "Distance": 228.32,
+    "FW_Keep": 72.78,
+    "Putts": 1.8,
+    "GIR": 61.9
+   }
+  },
+  {
+   "id": "1002917",
+   "name": "永峰 咲希",
+   "card": "cards/永峰咲希_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 49.4,
+    "FW_Keep": 47.1,
+    "Putts": 48.4,
+    "GIR": 48.2
+   },
+   "ranks": {
+    "Distance": "49",
+    "FW_Keep": "63",
+    "Putts": "49",
+    "GIR": "52"
+   },
+   "stats": {
+    "Distance": 237.54,
+    "FW_Keep": 64.79,
+    "Putts": 1.82,
+    "GIR": 65.87
+   }
+  },
+  {
+   "id": "1002919",
+   "name": "森井 あやめ",
+   "card": "cards/森井あやめ_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 40.0,
+    "FW_Keep": 65.4,
+    "Putts": 45.5,
+    "GIR": 59.2
+   },
+   "ranks": {
+    "Distance": "72",
+    "FW_Keep": "4",
+    "Putts": "63",
+    "GIR": "16"
+   },
+   "stats": {
+    "Distance": 229.6,
+    "FW_Keep": 76.79,
+    "Putts": 1.83,
+    "GIR": 70.23
+   }
+  },
+  {
+   "id": "1002962",
+   "name": "永井 花奈",
+   "card": "cards/永井花奈_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 46.0,
+    "FW_Keep": 56.2,
+    "Putts": 62.1,
+    "GIR": 59.5
+   },
+   "ranks": {
+    "Distance": "61",
+    "FW_Keep": "24",
+    "Putts": "9",
+    "GIR": "15"
+   },
+   "stats": {
+    "Distance": 234.66,
+    "FW_Keep": 70.76,
+    "Putts": 1.78,
+    "GIR": 70.32
+   }
+  },
+  {
+   "id": "1002975",
+   "name": "堀 琴音",
+   "card": "cards/堀琴音_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 36.9,
+    "FW_Keep": 60.2,
+    "Putts": 46.7,
+    "GIR": 55.8
+   },
+   "ranks": {
+    "Distance": "79",
+    "FW_Keep": "13",
+    "Putts": "57",
+    "GIR": "31"
+   },
+   "stats": {
+    "Distance": 226.92,
+    "FW_Keep": 73.39,
+    "Putts": 1.83,
+    "GIR": 68.86
+   }
+  },
+  {
+   "id": "1002990",
+   "name": "岡山 絵里",
+   "card": "cards/岡山絵里_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 50.1,
+    "FW_Keep": 54.1,
+    "Putts": 53.4,
+    "GIR": 55.8
+   },
+   "ranks": {
+    "Distance": "46",
+    "FW_Keep": "30",
+    "Putts": "34",
+    "GIR": "30"
+   },
+   "stats": {
+    "Distance": 238.12,
+    "FW_Keep": 69.37,
+    "Putts": 1.81,
+    "GIR": 68.89
+   }
+  },
+  {
+   "id": "1002994",
+   "name": "蛭田 みな美",
+   "card": "cards/蛭田みな美_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 51.3,
+    "FW_Keep": 49.8,
+    "Putts": 43.5,
+    "GIR": 58.9
+   },
+   "ranks": {
+    "Distance": "40",
+    "FW_Keep": "53",
+    "Putts": "69",
+    "GIR": "17"
+   },
+   "stats": {
+    "Distance": 239.17,
+    "FW_Keep": 66.56,
+    "Putts": 1.84,
+    "GIR": 70.09
+   }
+  },
+  {
+   "id": "1002999",
+   "name": "河本 結",
+   "card": "cards/河本結_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 50.7,
+    "FW_Keep": 49.7,
+    "Putts": 68.8,
+    "GIR": 52.3
+   },
+   "ranks": {
+    "Distance": "43",
+    "FW_Keep": "54",
+    "Putts": "4",
+    "GIR": "40"
+   },
+   "stats": {
+    "Distance": 238.63,
+    "FW_Keep": 66.51,
+    "Putts": 1.76,
+    "GIR": 67.49
+   }
+  },
+  {
+   "id": "1003010",
+   "name": "大里 桃子",
+   "card": "cards/大里桃子_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 38.7,
+    "FW_Keep": 30.9,
+    "Putts": 44.3,
+    "GIR": 37.0
+   },
+   "ranks": {
+    "Distance": "76",
+    "FW_Keep": "85",
+    "Putts": "66",
+    "GIR": "80"
+   },
+   "stats": {
+    "Distance": 228.5,
+    "FW_Keep": 54.17,
+    "Putts": 1.84,
+    "GIR": 61.49
+   }
+  },
+  {
+   "id": "1003024",
+   "name": "天本 ハルカ",
+   "card": "cards/天本ハルカ_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 51.3,
+    "FW_Keep": 56.4,
+    "Putts": 47.0,
+    "GIR": 60.3
+   },
+   "ranks": {
+    "Distance": "41",
+    "FW_Keep": "23",
+    "Putts": "55",
+    "GIR": "14"
+   },
+   "stats": {
+    "Distance": 239.13,
+    "FW_Keep": 70.88,
+    "Putts": 1.83,
+    "GIR": 70.64
+   }
+  },
+  {
+   "id": "1003025",
+   "name": "三ヶ島 かな",
+   "card": "cards/三ヶ島かな_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 46.7,
+    "FW_Keep": 53.1,
+    "Putts": 40.1,
+    "GIR": 50.5
+   },
+   "ranks": {
+    "Distance": "58",
+    "FW_Keep": "32",
+    "Putts": "74",
+    "GIR": "45"
+   },
+   "stats": {
+    "Distance": 235.26,
+    "FW_Keep": 68.73,
+    "Putts": 1.85,
+    "GIR": 66.8
+   }
+  },
+  {
+   "id": "1003039",
+   "name": "大出 瑞月",
+   "card": "cards/大出瑞月_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 43.0,
+    "FW_Keep": 61.3,
+    "Putts": 52.0,
+    "GIR": 47.9
+   },
+   "ranks": {
+    "Distance": "68",
+    "FW_Keep": "11",
+    "Putts": "37",
+    "GIR": "53"
+   },
+   "stats": {
+    "Distance": 232.14,
+    "FW_Keep": 74.13,
+    "Putts": 1.81,
+    "GIR": 65.77
+   }
+  },
+  {
+   "id": "1003043",
+   "name": "政田 夢乃",
+   "card": "cards/政田夢乃_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 46.3,
+    "FW_Keep": 50.7,
+    "Putts": 54.0,
+    "GIR": 57.1
+   },
+   "ranks": {
+    "Distance": "60",
+    "FW_Keep": "45",
+    "Putts": "31",
+    "GIR": "27"
+   },
+   "stats": {
+    "Distance": 234.92,
+    "FW_Keep": 67.13,
+    "Putts": 1.81,
+    "GIR": 69.4
+   }
+  },
+  {
+   "id": "1003706",
+   "name": "山城 奈々",
+   "card": "cards/山城奈々_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 59.9,
+    "FW_Keep": 38.0,
+    "Putts": 47.8,
+    "GIR": 50.0
+   },
+   "ranks": {
+    "Distance": "16",
+    "FW_Keep": "79",
+    "Putts": "52",
+    "GIR": "47"
+   },
+   "stats": {
+    "Distance": 246.41,
+    "FW_Keep": 58.79,
+    "Putts": 1.83,
+    "GIR": 66.61
+   }
+  },
+  {
+   "id": "1004190",
+   "name": "高橋 彩華",
+   "card": "cards/高橋彩華_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 47.0,
+    "FW_Keep": 56.6,
+    "Putts": 48.3,
+    "GIR": 62.2
+   },
+   "ranks": {
+    "Distance": "55",
+    "FW_Keep": "20",
+    "Putts": "51",
+    "GIR": "9"
+   },
+   "stats": {
+    "Distance": 235.55,
+    "FW_Keep": 71.04,
+    "Putts": 1.83,
+    "GIR": 71.41
+   }
+  },
+  {
+   "id": "1004256",
+   "name": "後藤 未有",
+   "card": "cards/後藤未有_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 45.0,
+    "FW_Keep": 52.5,
+    "Putts": 33.9,
+    "GIR": 39.0
+   },
+   "ranks": {
+    "Distance": "64",
+    "FW_Keep": "38",
+    "Putts": "84",
+    "GIR": "77"
+   },
+   "stats": {
+    "Distance": 233.81,
+    "FW_Keep": 68.32,
+    "Putts": 1.87,
+    "GIR": 62.25
+   }
+  },
+  {
+   "id": "1004257",
+   "name": "稲見 萌寧",
+   "card": "cards/稲見萌寧_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 50.5,
+    "FW_Keep": 53.9,
+    "Putts": 27.8,
+    "GIR": 20.7
+   },
+   "ranks": {
+    "Distance": "44",
+    "FW_Keep": "31",
+    "Putts": "86",
+    "GIR": "88"
+   },
+   "stats": {
+    "Distance": 238.44,
+    "FW_Keep": 69.23,
+    "Putts": 1.89,
+    "GIR": 55.07
+   }
+  },
+  {
+   "id": "1004258",
+   "name": "金澤 志奈",
+   "card": "cards/金澤志奈_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 36.2,
+    "FW_Keep": 64.3,
+    "Putts": 61.1,
+    "GIR": 54.5
+   },
+   "ranks": {
+    "Distance": "81",
+    "FW_Keep": "6",
+    "Putts": "11",
+    "GIR": "33"
+   },
+   "stats": {
+    "Distance": 226.38,
+    "FW_Keep": 76.12,
+    "Putts": 1.78,
+    "GIR": 68.38
+   }
+  },
+  {
+   "id": "1004298",
+   "name": "吉本 ここね",
+   "card": "cards/吉本ここね_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 30.0,
+    "FW_Keep": 70.4,
+    "Putts": 57.2,
+    "GIR": 57.5
+   },
+   "ranks": {
+    "Distance": "86",
+    "FW_Keep": "1",
+    "Putts": "18",
+    "GIR": "24"
+   },
+   "stats": {
+    "Distance": 221.06,
+    "FW_Keep": 80.06,
+    "Putts": 1.79,
+    "GIR": 69.57
+   }
+  },
+  {
+   "id": "1004306",
+   "name": "髙木 優奈",
+   "card": "cards/髙木優奈_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 47.1,
+    "FW_Keep": 56.5,
+    "Putts": 40.0,
+    "GIR": 60.3
+   },
+   "ranks": {
+    "Distance": "53",
+    "FW_Keep": "21",
+    "Putts": "77",
+    "GIR": "13"
+   },
+   "stats": {
+    "Distance": 235.64,
+    "FW_Keep": 70.94,
+    "Putts": 1.85,
+    "GIR": 70.67
+   }
+  },
+  {
+   "id": "1004345",
+   "name": "阿部 未悠",
+   "card": "cards/阿部未悠_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 54.2,
+    "FW_Keep": 54.7,
+    "Putts": 56.8,
+    "GIR": 56.5
+   },
+   "ranks": {
+    "Distance": "31",
+    "FW_Keep": "28",
+    "Putts": "19",
+    "GIR": "28"
+   },
+   "stats": {
+    "Distance": 241.58,
+    "FW_Keep": 69.77,
+    "Putts": 1.8,
+    "GIR": 69.14
+   }
+  },
+  {
+   "id": "1004810",
+   "name": "イ ミニョン",
+   "card": "cards/イミニョン_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 59.3,
+    "FW_Keep": 51.3,
+    "Putts": 56.7,
+    "GIR": 57.3
+   },
+   "ranks": {
+    "Distance": "18",
+    "FW_Keep": "42",
+    "Putts": "20",
+    "GIR": "25"
+   },
+   "stats": {
+    "Distance": 245.94,
+    "FW_Keep": 67.56,
+    "Putts": 1.8,
+    "GIR": 69.48
+   }
+  },
+  {
+   "id": "1004999",
+   "name": "菅沼 菜々",
+   "card": "cards/菅沼菜々_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 61.7,
+    "FW_Keep": 42.1,
+    "Putts": 50.5,
+    "GIR": 57.2
+   },
+   "ranks": {
+    "Distance": "10",
+    "FW_Keep": "68",
+    "Putts": "47",
+    "GIR": "26"
+   },
+   "stats": {
+    "Distance": 247.95,
+    "FW_Keep": 61.5,
+    "Putts": 1.82,
+    "GIR": 69.44
+   }
+  },
+  {
+   "id": "1005013",
+   "name": "髙久 みなみ",
+   "card": "cards/髙久みなみ_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 46.9,
+    "FW_Keep": 52.6,
+    "Putts": 39.4,
+    "GIR": 40.2
+   },
+   "ranks": {
+    "Distance": "57",
+    "FW_Keep": "37",
+    "Putts": "79",
+    "GIR": "72"
+   },
+   "stats": {
+    "Distance": 235.44,
+    "FW_Keep": 68.4,
+    "Putts": 1.86,
+    "GIR": 62.72
+   }
+  },
+  {
+   "id": "1005197",
+   "name": "山路 晶",
+   "card": "cards/山路晶_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 64.8,
+    "FW_Keep": 41.0,
+    "Putts": 46.3,
+    "GIR": 58.1
+   },
+   "ranks": {
+    "Distance": "5",
+    "FW_Keep": "72",
+    "Putts": "58",
+    "GIR": "20"
+   },
+   "stats": {
+    "Distance": 250.57,
+    "FW_Keep": 60.77,
+    "Putts": 1.83,
+    "GIR": 69.77
+   }
+  },
+  {
+   "id": "1005400",
+   "name": "神谷 そら",
+   "card": "cards/神谷そら_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 67.0,
+    "FW_Keep": 24.6,
+    "Putts": 56.0,
+    "GIR": 52.1
+   },
+   "ranks": {
+    "Distance": "3",
+    "FW_Keep": "87",
+    "Putts": "25",
+    "GIR": "42"
+   },
+   "stats": {
+    "Distance": 252.45,
+    "FW_Keep": 50.0,
+    "Putts": 1.8,
+    "GIR": 67.41
+   }
+  },
+  {
+   "id": "1005433",
+   "name": "内田 ことこ",
+   "card": "cards/内田ことこ_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 58.7,
+    "FW_Keep": 38.6,
+    "Putts": 51.6,
+    "GIR": 32.5
+   },
+   "ranks": {
+    "Distance": "20",
+    "FW_Keep": "77",
+    "Putts": "40",
+    "GIR": "84"
+   },
+   "stats": {
+    "Distance": 245.47,
+    "FW_Keep": 59.22,
+    "Putts": 1.81,
+    "GIR": 59.69
+   }
+  },
+  {
+   "id": "1005435",
+   "name": "安田 祐香",
+   "card": "cards/安田祐香_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 52.5,
+    "FW_Keep": 50.3,
+    "Putts": 55.9,
+    "GIR": 63.9
+   },
+   "ranks": {
+    "Distance": "36",
+    "FW_Keep": "50",
+    "Putts": "26",
+    "GIR": "6"
+   },
+   "stats": {
+    "Distance": 240.15,
+    "FW_Keep": 66.86,
+    "Putts": 1.8,
+    "GIR": 72.07
+   }
+  },
+  {
+   "id": "1005446",
+   "name": "佐久間 朱莉",
+   "card": "cards/佐久間朱莉_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 63.5,
+    "FW_Keep": 61.1,
+    "Putts": 64.2,
+    "GIR": 70.4
+   },
+   "ranks": {
+    "Distance": "6",
+    "FW_Keep": "12",
+    "Putts": "7",
+    "GIR": "1"
+   },
+   "stats": {
+    "Distance": 249.49,
+    "FW_Keep": 73.96,
+    "Putts": 1.77,
+    "GIR": 74.62
+   }
+  },
+  {
+   "id": "1005447",
+   "name": "稲垣 那奈子",
+   "card": "cards/稲垣那奈子_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 62.0,
+    "FW_Keep": 39.1,
+    "Putts": 47.6,
+    "GIR": 51.9
+   },
+   "ranks": {
+    "Distance": "8",
+    "FW_Keep": "76",
+    "Putts": "53",
+    "GIR": "44"
+   },
+   "stats": {
+    "Distance": 248.25,
+    "FW_Keep": 59.51,
+    "Putts": 1.83,
+    "GIR": 67.36
+   }
+  },
+  {
+   "id": "1005594",
+   "name": "藤田 かれん",
+   "card": "cards/藤田かれん_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 61.8,
+    "FW_Keep": 49.1,
+    "Putts": 53.9,
+    "GIR": 52.0
+   },
+   "ranks": {
+    "Distance": "9",
+    "FW_Keep": "57",
+    "Putts": "32",
+    "GIR": "43"
+   },
+   "stats": {
+    "Distance": 248.1,
+    "FW_Keep": 66.09,
+    "Putts": 1.81,
+    "GIR": 67.4
+   }
+  },
+  {
+   "id": "1005661",
+   "name": "泉田 琴菜",
+   "card": "cards/泉田琴菜_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 49.2,
+    "FW_Keep": 32.2,
+    "Putts": 44.7,
+    "GIR": 33.3
+   },
+   "ranks": {
+    "Distance": "50",
+    "FW_Keep": "84",
+    "Putts": "64",
+    "GIR": "82"
+   },
+   "stats": {
+    "Distance": 237.34,
+    "FW_Keep": 54.98,
+    "Putts": 1.84,
+    "GIR": 60.04
+   }
+  },
+  {
+   "id": "1005702",
+   "name": "尾関 彩美悠",
+   "card": "cards/尾関彩美悠_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 47.0,
+    "FW_Keep": 50.7,
+    "Putts": 57.7,
+    "GIR": 40.7
+   },
+   "ranks": {
+    "Distance": "56",
+    "FW_Keep": "44",
+    "Putts": "17",
+    "GIR": "70"
+   },
+   "stats": {
+    "Distance": 235.52,
+    "FW_Keep": 67.14,
+    "Putts": 1.79,
+    "GIR": 62.95
+   }
+  },
+  {
+   "id": "1006020",
+   "name": "桑木 志帆",
+   "card": "cards/桑木志帆_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 56.7,
+    "FW_Keep": 65.0,
+    "Putts": 68.5,
+    "GIR": 66.6
+   },
+   "ranks": {
+    "Distance": "27",
+    "FW_Keep": "5",
+    "Putts": "5",
+    "GIR": "2"
+   },
+   "stats": {
+    "Distance": 243.74,
+    "FW_Keep": 76.55,
+    "Putts": 1.76,
+    "GIR": 73.13
+   }
+  },
+  {
+   "id": "1006036",
+   "name": "都 玲華",
+   "card": "cards/都玲華_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 53.3,
+    "FW_Keep": 50.6,
+    "Putts": 56.0,
+    "GIR": 49.5
+   },
+   "ranks": {
+    "Distance": "33",
+    "FW_Keep": "47",
+    "Putts": "24",
+    "GIR": "50"
+   },
+   "stats": {
+    "Distance": 240.82,
+    "FW_Keep": 67.06,
+    "Putts": 1.8,
+    "GIR": 66.4
+   }
+  },
+  {
+   "id": "1006047",
+   "name": "川﨑 春花",
+   "card": "cards/川﨑春花_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 52.8,
+    "FW_Keep": 49.7,
+    "Putts": 43.5,
+    "GIR": 46.7
+   },
+   "ranks": {
+    "Distance": "34",
+    "FW_Keep": "55",
+    "Putts": "68",
+    "GIR": "58"
+   },
+   "stats": {
+    "Distance": 240.39,
+    "FW_Keep": 66.47,
+    "Putts": 1.84,
+    "GIR": 65.29
+   }
+  },
+  {
+   "id": "1006452",
+   "name": "仲村 果乃",
+   "card": "cards/仲村果乃_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 58.4,
+    "FW_Keep": 52.3,
+    "Putts": 55.6,
+    "GIR": 65.0
+   },
+   "ranks": {
+    "Distance": "21",
+    "FW_Keep": "39",
+    "Putts": "27",
+    "GIR": "5"
+   },
+   "stats": {
+    "Distance": 245.19,
+    "FW_Keep": 68.18,
+    "Putts": 1.8,
+    "GIR": 72.51
+   }
+  },
+  {
+   "id": "1006612",
+   "name": "寺岡 沙弥香",
+   "card": "cards/寺岡沙弥香_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 44.5,
+    "FW_Keep": 39.2,
+    "Putts": 27.3,
+    "GIR": 39.8
+   },
+   "ranks": {
+    "Distance": "65",
+    "FW_Keep": "75",
+    "Putts": "87",
+    "GIR": "73"
+   },
+   "stats": {
+    "Distance": 233.4,
+    "FW_Keep": 59.56,
+    "Putts": 1.9,
+    "GIR": 62.58
+   }
+  },
+  {
+   "id": "1006650",
+   "name": "吉田 鈴",
+   "card": "cards/吉田鈴_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 45.5,
+    "FW_Keep": 56.4,
+    "Putts": 60.2,
+    "GIR": 52.5
+   },
+   "ranks": {
+    "Distance": "63",
+    "FW_Keep": "22",
+    "Putts": "13",
+    "GIR": "38"
+   },
+   "stats": {
+    "Distance": 234.28,
+    "FW_Keep": 70.88,
+    "Putts": 1.78,
+    "GIR": 67.57
+   }
+  },
+  {
+   "id": "1006652",
+   "name": "吉澤 柚月",
+   "card": "cards/吉澤柚月_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 47.4,
+    "FW_Keep": 53.0,
+    "Putts": 62.6,
+    "GIR": 58.0
+   },
+   "ranks": {
+    "Distance": "52",
+    "FW_Keep": "33",
+    "Putts": "8",
+    "GIR": "21"
+   },
+   "stats": {
+    "Distance": 235.89,
+    "FW_Keep": 68.63,
+    "Putts": 1.78,
+    "GIR": 69.74
+   }
+  },
+  {
+   "id": "1006684",
+   "name": "ウー チャイェン",
+   "card": "cards/ウーチャイェン_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 55.6,
+    "FW_Keep": 49.4,
+    "Putts": 56.3,
+    "GIR": 66.4
+   },
+   "ranks": {
+    "Distance": "29",
+    "FW_Keep": "56",
+    "Putts": "23",
+    "GIR": "3"
+   },
+   "stats": {
+    "Distance": 242.81,
+    "FW_Keep": 66.31,
+    "Putts": 1.8,
+    "GIR": 73.04
+   }
+  },
+  {
+   "id": "1006708",
+   "name": "佐藤 心結",
+   "card": "cards/佐藤心結_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 56.8,
+    "FW_Keep": 51.2,
+    "Putts": 46.1,
+    "GIR": 57.7
+   },
+   "ranks": {
+    "Distance": "26",
+    "FW_Keep": "43",
+    "Putts": "59",
+    "GIR": "23"
+   },
+   "stats": {
+    "Distance": 243.85,
+    "FW_Keep": 67.5,
+    "Putts": 1.83,
+    "GIR": 69.63
+   }
+  },
+  {
+   "id": "1006728",
+   "name": "荒木 優奈",
+   "card": "cards/荒木優奈_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 58.9,
+    "FW_Keep": 49.0,
+    "Putts": 70.9,
+    "GIR": 56.3
+   },
+   "ranks": {
+    "Distance": "19",
+    "FW_Keep": "58",
+    "Putts": "2",
+    "GIR": "29"
+   },
+   "stats": {
+    "Distance": 245.57,
+    "FW_Keep": 66.06,
+    "Putts": 1.75,
+    "GIR": 69.07
+   }
+  },
+  {
+   "id": "1006785",
+   "name": "小林 光希",
+   "card": "cards/小林光希_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 57.5,
+    "FW_Keep": 51.5,
+    "Putts": 60.9,
+    "GIR": 57.9
+   },
+   "ranks": {
+    "Distance": "23",
+    "FW_Keep": "41",
+    "Putts": "12",
+    "GIR": "22"
+   },
+   "stats": {
+    "Distance": 244.38,
+    "FW_Keep": 67.66,
+    "Putts": 1.78,
+    "GIR": 69.71
+   }
+  },
+  {
+   "id": "1007103",
+   "name": "入谷 響",
+   "card": "cards/入谷響_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 59.9,
+    "FW_Keep": 30.3,
+    "Putts": 51.9,
+    "GIR": 42.6
+   },
+   "ranks": {
+    "Distance": "15",
+    "FW_Keep": "86",
+    "Putts": "39",
+    "GIR": "66"
+   },
+   "stats": {
+    "Distance": 246.43,
+    "FW_Keep": 53.73,
+    "Putts": 1.81,
+    "GIR": 63.68
+   }
+  },
+  {
+   "id": "1007125",
+   "name": "髙野 愛姫",
+   "card": "cards/髙野愛姫_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 51.2,
+    "FW_Keep": 58.1,
+    "Putts": 51.2,
+    "GIR": 61.9
+   },
+   "ranks": {
+    "Distance": "42",
+    "FW_Keep": "17",
+    "Putts": "42",
+    "GIR": "11"
+   },
+   "stats": {
+    "Distance": 239.09,
+    "FW_Keep": 72.03,
+    "Putts": 1.82,
+    "GIR": 71.28
+   }
+  },
+  {
+   "id": "1007211",
+   "name": "菅 楓華",
+   "card": "cards/菅楓華_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 45.8,
+    "FW_Keep": 55.9,
+    "Putts": 71.6,
+    "GIR": 62.2
+   },
+   "ranks": {
+    "Distance": "62",
+    "FW_Keep": "25",
+    "Putts": "1",
+    "GIR": "8"
+   },
+   "stats": {
+    "Distance": 234.46,
+    "FW_Keep": 70.53,
+    "Putts": 1.75,
+    "GIR": 71.42
+   }
+  },
+  {
+   "id": "1007184",
+   "name": "藤本 愛菜",
+   "card": "cards/藤本愛菜_2026.png",
+   "type": "GIR",
+   "scores": {
+    "Distance": 49.5,
+    "FW_Keep": 50.4,
+    "Putts": 55.3,
+    "GIR": 65.5
+   },
+   "ranks": {
+    "Distance": "48",
+    "FW_Keep": "49",
+    "Putts": "28",
+    "GIR": "4"
+   },
+   "stats": {
+    "Distance": 237.6,
+    "FW_Keep": 66.97,
+    "Putts": 1.8,
+    "GIR": 72.69
+   }
+  },
+  {
+   "id": "1007198",
+   "name": "倉林 紅",
+   "card": "cards/倉林紅_2026.png",
+   "type": "Distance",
+   "scores": {
+    "Distance": 59.5,
+    "FW_Keep": 43.4,
+    "Putts": 56.4,
+    "GIR": 52.5
+   },
+   "ranks": {
+    "Distance": "17",
+    "FW_Keep": "67",
+    "Putts": "22",
+    "GIR": "39"
+   },
+   "stats": {
+    "Distance": 246.11,
+    "FW_Keep": 62.38,
+    "Putts": 1.8,
+    "GIR": 67.57
+   }
+  },
+  {
+   "id": "1006712",
+   "name": "宮澤 美咲",
+   "card": "cards/宮澤美咲_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 43.7,
+    "FW_Keep": 61.8,
+    "Putts": 54.0,
+    "GIR": 58.5
+   },
+   "ranks": {
+    "Distance": "67",
+    "FW_Keep": "9",
+    "Putts": "30",
+    "GIR": "18"
+   },
+   "stats": {
+    "Distance": 232.71,
+    "FW_Keep": 74.42,
+    "Putts": 1.81,
+    "GIR": 69.94
+   }
+  },
+  {
+   "id": "1003044",
+   "name": "小祝 さくら",
+   "card": "cards/小祝さくら_2026.png",
+   "type": "Putts",
+   "scores": {
+    "Distance": 60.0,
+    "FW_Keep": 39.2,
+    "Putts": 64.2,
+    "GIR": 54.8
+   },
+   "ranks": {
+    "Distance": "14",
+    "FW_Keep": "74",
+    "Putts": "6",
+    "GIR": "32"
+   },
+   "stats": {
+    "Distance": 246.56,
+    "FW_Keep": 59.58,
+    "Putts": 1.77,
+    "GIR": 68.5
+   }
+  },
+  {
+   "id": "1003649",
+   "name": "仲宗根 澄香",
+   "card": "cards/仲宗根澄香_2026.png",
+   "type": "FW_Keep",
+   "scores": {
+    "Distance": 40.9,
+    "FW_Keep": 56.7,
+    "Putts": 51.6,
+    "GIR": 50.0
+   },
+   "ranks": {
+    "Distance": "71",
+    "FW_Keep": "19",
+    "Putts": "41",
+    "GIR": "48"
+   },
+   "stats": {
+    "Distance": 230.37,
+    "FW_Keep": 71.06,
+    "Putts": 1.81,
+    "GIR": 66.6
+   }
+  }
+ ]
+}
